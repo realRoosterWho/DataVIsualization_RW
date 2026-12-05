@@ -16,23 +16,23 @@
 var dataBaseline = [12.29, 12.50, 13.11, 14.03, 15.01, 15.72, 15.99, 15.82, 15.23, 14.30, 13.28, 12.55];
 
 // 定义图表的外边距
-var margin_0 = { top: 100, right: 20, bottom: 30, left: 40 };
+var margin = { top: 100, right: 20, bottom: 30, left: 40 };
 
 // 定义图表的宽度和高度
-var width = 300 - margin_0.left - margin_0.right;
-var height = 300 - margin_0.top - margin_0.bottom;
+var width = 300 - margin.left - margin.right;
+var height = 300 - margin.top - margin.bottom;
 
 // 选择 SVG 元素，并设置其宽度和高度
 var svg = d3.select('svg')
-    .attr('width', width + margin_0.left + margin_0.right)
-    .attr('height', height + margin_0.top + margin_0.bottom)
+    .attr('width', width + margin.left + margin.right)
+    .attr('height', height + margin.top + margin.bottom)
     .append('g')
-    .attr('transform', 'translate(' + margin_0.left + ',' + margin_0.top + ')');
+    .attr('transform', 'translate(' + margin.left + ',' + margin.top + ')');
 
 // 添加标题
 svg.append("text")
     .attr("x", (width / 2))
-    .attr("y", 0 - (margin_0.top / 2))
+    .attr("y", 0 - (margin.top / 2))
     .attr("text-anchor", "middle")
     .style("font-size", "20px")
     .text("基线");
